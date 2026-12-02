@@ -1,6 +1,11 @@
 # Change Log
 This file contains all the notable changes done to the Ballerina YAML Data package through the releases.
 
+## [Unreleased]
+
+### Fixed
+- [[#9060] Fix the duplicate map entry error message to include the duplicate key](https://github.com/ballerina-platform/ballerina-library/issues/9060)
+
 ## [1.0.1] - 2026-10-16
 
 ### Changed
