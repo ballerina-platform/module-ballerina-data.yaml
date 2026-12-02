@@ -78,7 +78,8 @@ function negativeDataProvider() returns [string, string][] => [
     ["negative_test_24.yaml", "'expected token differ from the actual token' at line: '1' column: '13'"],
     ["negative_test_25.yaml", "'expected a key for the block mapping' at line: '3' column: '6'"],
     ["negative_test_26.yaml", "'an alias node cannot have tag properties' at line: '2' column: '16'"],
-    ["negative_test_27.yaml", "'cannot have a block node inside a flow node' at line: '1' column: '7'"]
+    ["negative_test_27.yaml", "'cannot have a block node inside a flow node' at line: '1' column: '7'"],
+    ["negative_test_28.yaml", "'cannot have duplicate map entries for 'a'' at line: '2' column: '3'"]
 
 ];
 
