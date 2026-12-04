@@ -1,6 +1,11 @@
 # Change Log
 This file contains all the notable changes done to the Ballerina YAML Data package through the releases.
 
+## [Unreleased]
+
+### Fixed
+- [[#9426] Depend on `ballerina/constraint` so that constraint validation works in programs that do not import it](https://github.com/ballerina-platform/ballerina-library/issues/9426)
+
 ## [1.0.1] - 2026-10-16
 
 ### Changed
