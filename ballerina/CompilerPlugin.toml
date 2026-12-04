@@ -1,5 +1,5 @@
 [plugin]
-id = "constraint-compiler-plugin"
+id = "data.yaml-compiler-plugin"
 class = "io.ballerina.lib.data.yaml.compiler.YamlDataCompilerPlugin"
 
 [[dependency]]
